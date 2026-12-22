@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title><![CDATA[The Check Show]]></title>
+    <link>http://127.0.0.1:8080/</link>
+    <description>A feed the Linux check reads.</description>
+    <itunes:author>Nobody</itunes:author>
+    <itunes:image href="http://127.0.0.1:8080/cover.png"/>
+    <item>
+      <title><![CDATA[Second: Quokkas & Others]]></title>
+      <guid isPermaLink="false">check-2</guid>
+      <pubDate>Tue, 02 Dec 2025 10:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Notes that mention a marsupial.</p>]]></description>
+      <itunes:duration>00:10:00</itunes:duration>
+      <enclosure url="http://127.0.0.1:8080/second.mp3" length="2048" type="audio/mpeg"/>
+      <podcast:chapters url="http://127.0.0.1:8080/second.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="http://127.0.0.1:8080/second.vtt" type="text/vtt"/>
+    </item>
+    <item>
+      <title>First</title>
+      <guid isPermaLink="false">check-1</guid>
+      <pubDate>Mon, 01 Dec 2025 10:00:00 GMT</pubDate>
+      <description>Plain notes.</description>
+      <itunes:duration>300</itunes:duration>
+      <enclosure url="http://127.0.0.1:8080/first.mp3" length="1024" type="audio/mpeg"/>
+    </item>
+  </channel>
+</rss>

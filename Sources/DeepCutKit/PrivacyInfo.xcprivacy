@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  DeepCutKit's own privacy manifest: what the package's code does, whatever app it is in.
+  The host app keeps a manifest of its own for what it adds.
+
+  Nothing is tracked and nothing is collected by the package's authors: what leaves the device
+  goes to the feeds, directories and sync server the person using the app chose.
+
+  Required-reason APIs:
+  - UserDefaults, CA92.1: the package's own settings (speeds, the stream cache's and automatic
+    downloads' choices, recent finds, the directory and store chosen), read and written only by
+    the app it is in.
+  - File timestamps, C617.1: attributesOfItem and setAttributes on files inside the app's own
+    container (the library file, downloads, the stream cache, transcripts, backups), for their
+    sizes and modification dates: to prune the cache oldest first and to pick a library to adopt.
+  - Disk space, E174.1: volumeAvailableCapacityForImportantUsage, so automatic downloads start
+    nothing when the device is short of space, which the person sees as downloads not starting.
+  None of system boot time or active keyboards is used.
+-->
+<plist version="1.0">
+<dict>
+	<key>NSPrivacyTracking</key>
+	<false/>
+	<key>NSPrivacyTrackingDomains</key>
+	<array/>
+	<key>NSPrivacyCollectedDataTypes</key>
+	<array/>
+	<key>NSPrivacyAccessedAPITypes</key>
+	<array>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryUserDefaults</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>CA92.1</string>
+			</array>
+		</dict>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryFileTimestamp</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>C617.1</string>
+			</array>
+		</dict>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryDiskSpace</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>E174.1</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>

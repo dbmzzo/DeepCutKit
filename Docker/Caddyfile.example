@@ -1,0 +1,19 @@
+# Serves the archive's folder to podcast apps, under a secret path and nowhere else.
+# FEEDS_SECRET is a long random word (`openssl rand -hex 24`), the same one that ends
+# "feeds_at:" in archive.yaml. No folder is ever listed: an address has to be known.
+# Only what an app needs is served: each show's feed, the list of feeds, covers, audio,
+# chapters and transcripts. show.json, each episode's .json record and the feeds as fetched
+# (feed/*.xml) name the publisher's feed, which may carry a private token: never served.
+:8089 {
+	handle_path /{$FEEDS_SECRET}/* {
+		@served path /feeds.opml /*/feed.xml /*/cover.* /*/*.chapters.json /*/*.transcript.* /*/*.mp3 /*/*.m4a /*/*.m4b /*/*.aac /*/*.mp4 /*/*.m4v /*/*.mov /*/*.ogg /*/*.oga /*/*.opus /*/*.wav /*/*.flac
+		handle @served {
+			root * /archive
+			file_server
+		}
+		handle {
+			respond 404
+		}
+	}
+	respond 404
+}

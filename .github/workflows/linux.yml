@@ -1,0 +1,11 @@
+# The engine builds on Linux without its player; this is the check that it still does.
+name: Linux
+on:
+  push:
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: Docker/check-linux.sh

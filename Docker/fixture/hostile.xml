@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>feeds.opml</title>
+    <link>http://127.0.0.1:8080/</link>
+    <description>A show titled as the archive's own list of feeds, whose audio is misnamed or slow.</description>
+    <item>
+      <title>Odd</title>
+      <guid isPermaLink="false">hostile-odd</guid>
+      <pubDate>Wed, 03 Dec 2025 10:00:00 GMT</pubDate>
+      <enclosure url="http://127.0.0.1:8080/odd.json" length="3000" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Drip</title>
+      <guid isPermaLink="false">hostile-drip</guid>
+      <pubDate>Tue, 02 Dec 2025 10:00:00 GMT</pubDate>
+      <enclosure url="http://127.0.0.1:8081/drip.mp3" length="4096" type="audio/mpeg"/>
+    </item>
+  </channel>
+</rss>

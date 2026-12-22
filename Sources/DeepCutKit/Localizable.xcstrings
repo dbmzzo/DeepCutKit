@@ -1,0 +1,991 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "“%@”" : {
+      "comment" : "A server's name in quotation marks"
+    },
+    "“%@” isn’t a setting here: interval, keep, since, max_speed, max_per_check, hours, min_free, feeds_at and shows are." : {
+
+    },
+    "“%@” isn’t something a show has: feed, name, keep and since are." : {
+
+    },
+    "“shows:” is followed by one show a line, each starting with “- ”." : {
+
+    },
+    "%@ can’t open that backup. Export it again, then try again." : {
+
+    },
+    "%@ needs an update" : {
+
+    },
+    "%@ needs an update to sync with this copy." : {
+
+    },
+    "%@: %@" : {
+      "comment" : "One feed that failed: its name, then why."
+    },
+    "%lld added to Up Next" : {
+
+    },
+    "%lld episodes" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "1 episode"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld episodes"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld failed" : {
+      "comment" : "How many shows a refresh or import couldn't load: \"2 failed\""
+    },
+    "%lld files couldn’t be read" : {
+      "comment" : "In the Activity log: how many of the sync server's files couldn't be read.",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "1 file couldn’t be read"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld files couldn’t be read"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld lists" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "1 list"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld lists"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld lists couldn’t be read and were skipped." : {
+      "comment" : "Lists a backup held that were unreadable (a wrong type, or an option from a newer app).",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "One list couldn’t be read and was skipped."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld lists couldn’t be read and were skipped."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld lists were skipped: they would have included themselves." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "One list was skipped: it would have included itself."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld lists were skipped: they would have included themselves."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld marked unplayed" : {
+      "comment" : "After a toast that put several episodes up next: how many of them were finished and are now unplayed."
+    },
+    "%lld new episodes" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "1 new episode"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld new episodes"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld of %lld added to Up Next" : {
+      "comment" : "A toast: some of the episodes picked were added to Up Next, as many as it had room for."
+    },
+    "%lld of %lld playing next" : {
+      "comment" : "A toast: some of the episodes picked were put up next, as many as Up Next had room for."
+    },
+    "%lld playing next" : {
+
+    },
+    "%lld shows" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "1 show"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld shows"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld shows couldn’t be added:" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "1 show couldn’t be added:"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld shows couldn’t be added:"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld shows were already here." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "1 show was already here."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld shows were already here."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld times" : {
+      "comment" : "How many times something happened in a day, in the Activity log: \"4 times\"",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Once"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld times"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld times, %@" : {
+      "comment" : "How many times something happened in a run, and from when to when, in the Activity log: \"4 times, 2:10–2:55 PM\""
+    },
+    "%lld waiting" : {
+      "comment" : "In the Activity log: how many episodes automatic downloads would have fetched: \"3 waiting\""
+    },
+    "%lld were already here." : {
+      "comment" : "Shows an import skipped, after \"Added N shows.\"",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "1 was already here."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld were already here."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "7 Days" : {
+
+    },
+    "12 Months" : {
+
+    },
+    "20 to 45 min" : {
+
+    },
+    "30 Days" : {
+
+    },
+    "45 to 90 min" : {
+
+    },
+    "A show starts with “- ”." : {
+
+    },
+    "Added %@, and merged listening history for %@." : {
+
+    },
+    "Added %@, and merged listening history." : {
+
+    },
+    "Added %@." : {
+      "comment" : "What an import added: \"Added 3 shows and 1 list.\""
+    },
+    "Added to Up Next" : {
+      "comment" : "Text that appears when an episode is added to the up next list.",
+      "isCommentAutoGenerated" : true
+    },
+    "Added to Up Next · Marked unplayed" : {
+
+    },
+    "All" : {
+
+    },
+    "All Episodes" : {
+
+    },
+    "An interval is a time such as 30m, 6h or 1d." : {
+
+    },
+    "and %lld more." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "and 1 more."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "and %lld more."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Any" : {
+
+    },
+    "Any Length" : {
+
+    },
+    "Apple Podcasts search isn’t responding. Try again later." : {
+
+    },
+    "Apple Podcasts sent a reply %@ couldn’t read. Try again." : {
+
+    },
+    "Automatic downloads paused" : {
+
+    },
+    "Automatic downloads removed" : {
+
+    },
+    "Backup exported" : {
+
+    },
+    "Backup imported" : {
+
+    },
+    "Bookmark" : {
+      "comment" : "In the Activity log, under Restored: what was put back was a bookmark."
+    },
+    "Both" : {
+
+    },
+    "Cellular data is off for %@." : {
+
+    },
+    "Chapter %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chapter %lld"
+          }
+        }
+      }
+    },
+    "Couldn’t add any of the shows in that OPML file." : {
+
+    },
+    "Couldn’t be loaded" : {
+
+    },
+    "Couldn’t be saved" : {
+
+    },
+    "Couldn’t connect to %@. A VPN, firewall, or content blocker may be blocking it." : {
+
+    },
+    "Couldn’t download" : {
+
+    },
+    "Couldn’t download this episode. Try again." : {
+
+    },
+    "Couldn’t download: %@" : {
+      "comment" : "A failed download's toast, with why: “Couldn’t download: Server not found”."
+    },
+    "Couldn’t find %@. A DNS filter or content blocker on this network may be blocking it. Podcast audio often goes through tracking services." : {
+
+    },
+    "Couldn’t find that folder on the server." : {
+
+    },
+    "Couldn’t find that server." : {
+      "comment" : "Error message when a network request fails because the server's address couldn't be found.",
+      "isCommentAutoGenerated" : true
+    },
+    "Couldn’t load that feed. Check the URL and try again." : {
+
+    },
+    "Couldn’t open episode" : {
+
+    },
+    "Couldn’t open list" : {
+
+    },
+    "Couldn’t open show" : {
+
+    },
+    "Couldn’t reach the internet" : {
+      "comment" : "Why a refresh stopped: the first several feeds couldn’t be reached."
+    },
+    "Couldn’t reach the server" : {
+
+    },
+    "Couldn’t reach the server. Check your connection, then try again." : {
+
+    },
+    "Couldn’t read list" : {
+
+    },
+    "Couldn’t read the server’s copy." : {
+
+    },
+    "Couldn’t refresh" : {
+
+    },
+    "Couldn’t refresh show" : {
+
+    },
+    "Couldn’t save artwork" : {
+
+    },
+    "Couldn’t save list" : {
+
+    },
+    "Couldn’t sync" : {
+
+    },
+    "Couldn’t undo" : {
+
+    },
+    "Couldn’t update episode" : {
+
+    },
+    "Download failed" : {
+
+    },
+    "Download removed" : {
+
+    },
+    "Downloaded" : {
+
+    },
+    "Downloaded %@" : {
+
+    },
+    "Each show’s “-” starts in the same column." : {
+
+    },
+    "Enter a feed URL, like https://example.com/feed.xml." : {
+
+    },
+    "Episode changed by publisher" : {
+      "comment" : "A reason why an episode was changed by the show's publisher.",
+      "isCommentAutoGenerated" : true
+    },
+    "Expected a name, a colon, a space and a value." : {
+
+    },
+    "Feed moved" : {
+      "comment" : "In the Activity log: a show's feed said it had moved, and the new address was taken."
+    },
+    "Feed too large" : {
+
+    },
+    "feeds_at is the address the archive’s folder is served at, such as http://192.168.1.20:8089/a-long-secret." : {
+
+    },
+    "Finished" : {
+      "comment" : "On the Listening screen: episodes played through to the end in the period. Deliberately not \"Played\", which is an episode's state and can be set by hand."
+    },
+    "Follow to keep bookmarks in this episode." : {
+
+    },
+    "Followed" : {
+
+    },
+    "hours is a start and an end, such as 01:00-07:00." : {
+
+    },
+    "iCloud Sync off" : {
+
+    },
+    "iCloud Sync on" : {
+
+    },
+    "iCloud unavailable" : {
+
+    },
+    "Imported %lld shows" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Imported 1 show"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Imported %lld shows"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "No new shows"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "In Progress" : {
+
+    },
+    "Indent with spaces, not tabs." : {
+
+    },
+    "keep is “all” or a number of episodes." : {
+
+    },
+    "Latest Episodes" : {
+
+    },
+    "Line %lld: %@" : {
+
+    },
+    "List" : {
+      "comment" : "In the Activity log, under Restored: what was put back was a list."
+    },
+    "Marked unplayed" : {
+
+    },
+    "max_per_check is a number of episodes." : {
+
+    },
+    "max_speed is a size a second, such as 500KB or 5MB." : {
+
+    },
+    "Merged listening history for %@." : {
+
+    },
+    "Merged listening history." : {
+
+    },
+    "min_free is a size, such as 500GB." : {
+
+    },
+    "Never Started" : {
+
+    },
+    "No episodes in the feed" : {
+
+    },
+    "No new episodes" : {
+
+    },
+    "No speech was found in the episode." : {
+
+    },
+    "Not a feed %@ can read" : {
+
+    },
+    "Not a web address" : {
+
+    },
+    "Not added" : {
+      "comment" : "A toast: the episode was not put up next, as Up Next is full. Followed by how many it holds."
+    },
+    "Not connected to the internet" : {
+
+    },
+    "Not found" : {
+      "comment" : "Why a feed didn't refresh: the server has no feed at that address."
+    },
+    "Not signed in to iCloud" : {
+      "comment" : "Text for the case when syncing stops because the user isn't signed into iCloud.",
+      "isCommentAutoGenerated" : true
+    },
+    "Nothing new to add." : {
+
+    },
+    "now at %@" : {
+      "comment" : "In the Activity log: where a show's feed has moved to."
+    },
+    "Off: iCloud account changed" : {
+
+    },
+    "Off: iCloud data deleted" : {
+
+    },
+    "Off: server data deleted" : {
+
+    },
+    "Over 90 min" : {
+
+    },
+    "Playing next" : {
+      "comment" : "Text used to announce the action of playing the next episode.",
+      "isCommentAutoGenerated" : true
+    },
+    "Playing next · Marked unplayed" : {
+      "comment" : "Text for a button that marks an episode as unplayed and plays the next episode.",
+      "isCommentAutoGenerated" : true
+    },
+    "Podcast Index search isn’t responding. Try again later." : {
+
+    },
+    "Podcast Index sent a reply %@ couldn’t read. Try again." : {
+
+    },
+    "Podcast Index turned down %@’s key. Switch to Apple Podcasts in Settings." : {
+
+    },
+    "Points into local network" : {
+      "comment" : "Why a feed didn't refresh: it redirected to a device on the local network."
+    },
+    "Ready to play" : {
+      "comment" : "Text to be displayed as a toast when the player is ready to play an episode.",
+      "isCommentAutoGenerated" : true
+    },
+    "Refreshed %lld shows" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Refreshed 1 show"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Refreshed %lld shows"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Couldn’t refresh shows"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Refreshed %lld shows in background" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Refreshed 1 show in background"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Refreshed %lld shows in background"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Couldn’t refresh shows in background"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Removed from Up Next" : {
+      "comment" : "Text shown as a toast when an episode is removed from the Up Next list.",
+      "isCommentAutoGenerated" : true
+    },
+    "Restored" : {
+      "comment" : "In the Activity log: something was put back from Recently Deleted."
+    },
+    "Saved" : {
+
+    },
+    "Server error" : {
+      "comment" : "Why a feed didn't refresh: the server answered with an error."
+    },
+    "Server not found" : {
+
+    },
+    "Show" : {
+      "comment" : "In the Activity log, under Restored: what was put back was a show."
+    },
+    "Show %@ has no feed." : {
+
+    },
+    "since is a day written as 2024-01-31." : {
+
+    },
+    "Skipped: couldn’t play" : {
+
+    },
+    "Something went wrong in your library. Try again." : {
+
+    },
+    "Something went wrong. Try again." : {
+
+    },
+    "Started" : {
+
+    },
+    "Synced from iCloud" : {
+
+    },
+    "Synced, some files unreadable" : {
+
+    },
+    "Taking the audio would leave less room on the disk than asked for." : {
+
+    },
+    "That backup is incomplete. Export it again, then try again." : {
+
+    },
+    "That episode is no longer in your library." : {
+
+    },
+    "That episode is too large to download." : {
+
+    },
+    "That feed is too large." : {
+
+    },
+    "That feed isn’t at that address anymore." : {
+
+    },
+    "That feed points into your local network, which %@ won’t open." : {
+
+    },
+    "That file isn’t a %@ backup." : {
+
+    },
+    "That file isn’t an OPML file %@ can read." : {
+
+    },
+    "That isn’t a web address %@ can open." : {
+
+    },
+    "That OPML file has no shows in it." : {
+
+    },
+    "That show is no longer in your library." : {
+
+    },
+    "The audio arrived too slowly." : {
+
+    },
+    "The audio couldn’t be loaded." : {
+
+    },
+    "The audio file is missing on the server. The feed may have replaced it. Refresh the show, then try again." : {
+
+    },
+    "The audio file is too large." : {
+
+    },
+    "The audio’s address redirects somewhere that can’t be followed." : {
+
+    },
+    "The episode couldn’t be downloaded." : {
+
+    },
+    "The episode has no audio to download." : {
+
+    },
+    "The episode’s audio couldn’t be read." : {
+
+    },
+    "The feed’s server had a problem. Try again later." : {
+
+    },
+    "The file has no “shows:”." : {
+
+    },
+    "The folder holds a copy’s files but not its deepcut.json, so it wasn’t used. If the copy was deleted, delete what is left of it in the folder and connect again." : {
+
+    },
+    "The language for this transcript couldn’t be downloaded." : {
+
+    },
+    "The publisher removed this episode from the feed, so it can’t stream. If it comes back, it will play after the show refreshes." : {
+
+    },
+    "The publisher’s file has no text in it." : {
+
+    },
+    "The publisher’s transcript file isn’t there." : {
+
+    },
+    "the server" : {
+
+    },
+    "The server answered %lld." : {
+
+    },
+    "The server refused the sign-in." : {
+
+    },
+    "The server returned an error" : {
+
+    },
+    "The server returned an error. Try again later." : {
+
+    },
+    "The server took too long to respond. Try again." : {
+
+    },
+    "The server took too long. Try again." : {
+
+    },
+    "The server’s copy is encrypted. Enter its passphrase." : {
+
+    },
+    "The server’s copy isn’t encrypted. Turn off Encrypt to sync with it." : {
+
+    },
+    "The server’s copy isn’t there. If it was deleted, connect again to start a new one." : {
+
+    },
+    "The server’s copy kept changing. Try again." : {
+
+    },
+    "The server’s copy was deleted." : {
+
+    },
+    "The transcript couldn’t be made." : {
+
+    },
+    "This backup is from a newer version of %@. Update the app, then try again." : {
+
+    },
+    "This copy of %@ has no Podcast Index key. Switch to Apple Podcasts in Settings." : {
+
+    },
+    "This device can’t make a transcript itself." : {
+
+    },
+    "This episode has %lld bookmarks, the most it can hold." : {
+
+    },
+    "This episode has no audio file to download." : {
+
+    },
+    "This episode’s audio couldn’t be played." : {
+
+    },
+    "This isn’t a feed %@ can read." : {
+
+    },
+    "This line belongs to nothing: shows go under “shows:”." : {
+
+    },
+    "This server can’t keep two devices’ changes apart, so it can’t be used for sync." : {
+
+    },
+    "This server doesn’t say when a file has changed, so it can’t be synced with." : {
+
+    },
+    "This server needs an https address to sign in." : {
+
+    },
+    "This show has no episodes to play yet." : {
+
+    },
+    "Today" : {
+
+    },
+    "Too large to download" : {
+
+    },
+    "Took too long" : {
+
+    },
+    "Took too long to load" : {
+
+    },
+    "Transcript made" : {
+
+    },
+    "Under 1 GB free" : {
+      "comment" : "In the Activity log: why automatic downloads stopped."
+    },
+    "Under 20 min" : {
+
+    },
+    "Unfollowed" : {
+
+    },
+    "Unplayed" : {
+
+    },
+    "Untitled Episode" : {
+
+    },
+    "Up Next holds %lld" : {
+      "comment" : "After a toast that put fewer up next than were picked: the most Up Next holds."
+    },
+    "Use an https address. http works only for a server on your own network." : {
+
+    },
+    "was “%@”" : {
+      "comment" : "In the Activity log: an episode's title before its publisher changed it."
+    },
+    "was dated %@" : {
+      "comment" : "In the Activity log: an episode's date before its publisher changed it."
+    },
+    "Without %@" : {
+      "comment" : "A list name for a search that only leaves words out."
+    },
+    "Wrong passphrase." : {
+
+    },
+    "Yesterday" : {
+
+    },
+    "You already follow “%@” at another address." : {
+      "comment" : "Following a feed that is a show already followed, under another address."
+    },
+    "You’re not connected to the internet." : {
+
+    }
+  },
+  "version" : "1.1"
+}

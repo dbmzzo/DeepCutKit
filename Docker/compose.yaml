@@ -1,0 +1,37 @@
+# A podcast archive that keeps itself. Copy archive.example.yaml to ./data/archive.yaml,
+# write your shows in, then:
+#   docker compose up -d
+# The episodes land in ./archive, a folder a show; the library file in ./data indexes them.
+# Named, so it never shares a project with another compose file in a folder called Docker.
+name: deepcut-archive
+services:
+  deepcut:
+    build:
+      context: ..
+      dockerfile: Docker/Dockerfile
+    restart: unless-stopped
+    # Who owns what lands in the two folders: your own ids (`id -u`, `id -g`).
+    user: "${DEEPCUT_UID:-1000}:${DEEPCUT_GID:-1000}"
+    environment:
+      TZ: Etc/UTC
+    volumes:
+      - ./data:/data
+      - ./archive:/archive
+
+  # Optional: serves the archive back as podcast feeds, one a show, so an app can follow it
+  # and play what a publisher has since taken down. Copy Caddyfile.example to ./Caddyfile,
+  # set FEEDS_SECRET, and add to data/archive.yaml:
+  #   feeds_at: http://<this machine, as your devices reach it>:8089/<the secret>
+  # Then follow <feeds_at>/<Show>/feed.xml, or import <feeds_at>/feeds.opml for all of them.
+  # The secret is all that guards it: publish the port only where you mean it to be reached
+  # (a VPN's address, say), never to the internet as it stands.
+  # feeds:
+  #   image: caddy:2-alpine
+  #   restart: unless-stopped
+  #   environment:
+  #     FEEDS_SECRET: ${FEEDS_SECRET:?set FEEDS_SECRET}
+  #   ports:
+  #     - "127.0.0.1:8089:8089"
+  #   volumes:
+  #     - ./Caddyfile:/etc/caddy/Caddyfile:ro
+  #     - ./archive:/archive:ro

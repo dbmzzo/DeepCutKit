@@ -1,0 +1,37 @@
+# What the archive keeps. Copy to data/archive.yaml and write your own shows in.
+# Read again at every check: add a show and it is kept from the next one; take one out
+# (or put a # before its lines) and it is no longer kept. Nothing on disk is ever deleted.
+
+interval: 6h          # how often feeds are checked: 30m, 6h, 1d
+
+# Limits, each of which may be left out:
+max_speed: 5MB        # the most to download in a second
+max_per_check: 50     # the most episodes to fetch at each check; the rest wait for the next
+hours: 01:00-07:00    # fetch episodes only between these, by the container's clock (TZ);
+                      # feeds are still checked at any hour. 22:00-06:00 runs through midnight
+min_free: 100GB       # fetch nothing that would leave less room than this on the disk,
+                      # checked again as each episode arrives, whatever its feed says
+# A fetch slower than 4 KB a second over a minute (half max_speed, if that is lower) is
+# given up and tried at the next check.
+
+# Where this archive's folder is served, if it is (compose.yaml has a server for it): each
+# show then gets a feed.xml of what is kept of it, for a podcast app to follow.
+# feeds_at: http://192.168.1.20:8089/a-long-secret
+# The secret is never printed: the log says only what follows it ("…/A%20Show/feed.xml").
+
+# For every show that doesn't say otherwise (both may be left out):
+keep: all             # all, or each show's newest so many episodes
+# since: 2020-01-01   # only episodes published from this day on
+
+shows:
+  - feed: https://example.com/a-show/feed.xml
+    name: A Show                # only for you, reading this file
+
+  - feed: https://example.com/a-daily-show/feed.xml
+    name: A Daily Show
+    keep: 50                    # its newest 50
+
+  - feed: https://example.com/an-old-show/feed.xml
+    since: 2024-01-01
+
+  - https://example.com/just-an-address/feed.xml
